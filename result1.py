@@ -1,4 +1,5 @@
-name=input("Enter naame:")
+name=input("Enter name:")
+Course=input("Enter course:")
 Marks=[]
 
 for i in range(5):
@@ -11,6 +12,7 @@ if all(m>=35 for m in Marks):
 else:
     result="FAIL"
 print("Name:",name)
+print("Course:",Course) 
 print("Total marks:", total)
 print("Percentage:", percentage)
 print("result:",result)
